@@ -80,4 +80,4 @@ Publish directory: dist
 
 ## ავტორი
 
-Created for React final assignment.
+Nikoloz Nozadze
